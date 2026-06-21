@@ -1,0 +1,6 @@
+{
+  "name": "PFC Unisex Gym",
+  "description": "Premium fitness center in Malakpet, Hyderabad - PFC Unisex Gym offers state-of-the-art equipment, professional trainers, and personalized programs. Rated 4.9 stars.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
